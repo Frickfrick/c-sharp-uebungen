@@ -1,0 +1,14 @@
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\bin\Debug\net8.0\GrundlagenundAusgabe.exe
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\bin\Debug\net8.0\GrundlagenundAusgabe.deps.json
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\bin\Debug\net8.0\GrundlagenundAusgabe.runtimeconfig.json
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\bin\Debug\net8.0\GrundlagenundAusgabe.dll
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\bin\Debug\net8.0\GrundlagenundAusgabe.pdb
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.AssemblyInfoInputs.cache
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.AssemblyInfo.cs
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.csproj.CoreCompileInputs.cache
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.dll
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\refint\GrundlagenundAusgabe.dll
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.pdb
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\GrundlagenundAusgabe.genruntimeconfig.cache
+C:\Users\ye.ragulina\Desktop\C#\GrundlagenundAusgabe\obj\Debug\net8.0\ref\GrundlagenundAusgabe.dll
