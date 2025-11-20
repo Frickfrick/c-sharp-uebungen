@@ -1,0 +1,14 @@
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\bin\Debug\net10.0\SchereSteinPapier.exe
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\bin\Debug\net10.0\SchereSteinPapier.deps.json
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\bin\Debug\net10.0\SchereSteinPapier.runtimeconfig.json
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\bin\Debug\net10.0\SchereSteinPapier.dll
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\bin\Debug\net10.0\SchereSteinPapier.pdb
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.AssemblyInfoInputs.cache
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.AssemblyInfo.cs
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.csproj.CoreCompileInputs.cache
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.dll
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\refint\SchereSteinPapier.dll
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.pdb
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\SchereSteinPapier.genruntimeconfig.cache
+C:\Users\serge\OneDrive\Desktop\SchereSteinPapier\obj\Debug\net10.0\ref\SchereSteinPapier.dll
